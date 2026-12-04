@@ -2,36 +2,36 @@ about:
   description: "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
   license: BSD-3-Clause
   homepage: https://flutter.dev
-  head: 9ede434
+  head: dddb1f3
   archived: false
   latestVersion: "3.19.0-0.1.pre"
   latestRelease: "3.19.0-0.1.pre"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:03:15Z
+  collectedAt: 2026-12-04T01:46:59Z
 timeline:
   created: 2015-03-06
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-04
   lastVersion: 2024-01-11
   lastRelease: 2024-01-11
   lastPrerelease: 
 popularity:
-  star: 181564
-  watcher: 3562
-  fork: 31985
+  star: 181581
+  watcher: 3564
+  fork: 31988
   release: 7
-  contributor: 2174
-  pullRequest: 78834
-  issue: 117373
+  contributor: 2183
+  pullRequest: 78900
+  issue: 117404
 language:
-  Dart: 92969015
-  C++: 20486074
-  Objective-C++: 3441969
+  Dart: 93149030
+  C++: 20589040
+  Objective-C++: 3456534
   Java: 3439589
-  Objective-C: 776690
+  Objective-C: 780800
   Kotlin: 689803
-  C: 686958
+  C: 689789
   Go Template: 638838
-  Python: 552173
+  Python: 553992
   GLSL: 293432
   Swift: 236247
   CMake: 175377
@@ -44,86 +44,86 @@ language:
   CSS: 6019
   Lex: 2259
   HLSL: 898
-totalBytes: 124755917
+totalBytes: 125062223
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 516
-    openPR: 377
-    closedIssue: 228
-    openIssue: 420
-    commit: 588
+    mergedPR: 509
+    openPR: 371
+    closedIssue: 202
+    openIssue: 404
+    commit: 654
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
-    mergedPR: 1041
-    openPR: 557
-    closedIssue: 619
-    openIssue: 714
-    commit: 1189
+    mergedPR: 1072
+    openPR: 544
+    closedIssue: 612
+    openIssue: 707
+    commit: 1255
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
-    mergedPR: 1529
-    openPR: 656
-    closedIssue: 993
-    openIssue: 948
-    commit: 1724
+    mergedPR: 1556
+    openPR: 648
+    closedIssue: 1002
+    openIssue: 949
+    commit: 1790
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
-    mergedPR: 3151
-    openPR: 792
-    closedIssue: 2113
-    openIssue: 1398
-    commit: 3386
+    mergedPR: 3197
+    openPR: 784
+    closedIssue: 2131
+    openIssue: 1399
+    commit: 3452
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
-    mergedPR: 6062
-    openPR: 844
-    closedIssue: 4354
-    openIssue: 2043
-    commit: 6528
+    mergedPR: 6096
+    openPR: 834
+    closedIssue: 4348
+    openIssue: 2040
+    commit: 6594
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
-    mergedPR: 11598
-    openPR: 847
-    closedIssue: 12575
-    openIssue: 3548
-    commit: 10952
+    mergedPR: 11621
+    openPR: 837
+    closedIssue: 12557
+    openIssue: 3543
+    commit: 10944
 total:
   release: 7
-  mergedPR: 51709
-  openPR: 847
-  closedIssue: 104512
-  openIssue: 12861
-  commit: 92964
+  mergedPR: 51766
+  openPR: 837
+  closedIssue: 104548
+  openIssue: 12856
+  commit: 93020
 ---
 path: /home/runner/.x-repo/github.com/flutter/flutter
-collectedAt: 2026-12-02T23:04:55Z
+collectedAt: 2026-12-04T01:48:41Z
 loc:
   Dart:
-    code: 2046286
-    comments: 342465
-    blanks: 285791
-    files: 6641
+    code: 2050804
+    comments: 342734
+    blanks: 286265
+    files: 6645
   Cpp:
-    code: 399906
-    comments: 39849
-    blanks: 73820
-    files: 1841
+    code: 401682
+    comments: 40034
+    blanks: 74104
+    files: 1844
   CHeader:
-    code: 96011
-    comments: 52810
-    blanks: 33813
-    files: 1782
+    code: 96333
+    comments: 52995
+    blanks: 33874
+    files: 1785
   ObjectiveCpp:
-    code: 65409
-    comments: 7596
-    blanks: 12426
+    code: 65647
+    comments: 7632
+    blanks: 12468
     files: 222
   Java:
     code: 60566
@@ -131,24 +131,24 @@ loc:
     blanks: 10422
     files: 321
   Json:
-    code: 46331
+    code: 46337
     comments: 0
     blanks: 102
     files: 252
   Yaml:
-    code: 15147
-    comments: 2244
-    blanks: 1911
-    files: 261
+    code: 15145
+    comments: 2241
+    blanks: 1909
+    files: 260
   Kotlin:
     code: 13277
     comments: 1993
     blanks: 2032
     files: 118
   Python:
-    code: 11262
-    comments: 1622
-    blanks: 2547
+    code: 11299
+    comments: 1623
+    blanks: 2551
     files: 105
   Glsl:
     code: 6553
@@ -281,10 +281,10 @@ loc:
     blanks: 175
     files: 106
 total:
-  code: 2790230
-  comments: 505551
-  blanks: 442997
-  files: 13258
+  code: 2797125
+  comments: 506224
+  blanks: 443860
+  files: 13267
 ---
 date: "2024-08-16T02:30:56Z"
 repo:
