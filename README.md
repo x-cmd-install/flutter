@@ -14,15 +14,15 @@ x install flutter
 
 ## Code insight
 
-Total: **2,829,204** lines of code across **10810** files in the top 5 languages.
+Total: **2,832,478** lines of code across **10810** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Dart | 2,073,773 | 344,374 | 288,992 | 6611 |
-| Cpp | 411,852 | 40,958 | 75,493 | 1860 |
-| CHeader | 97,055 | 53,527 | 34,045 | 1795 |
-| ObjectiveCpp | 65,912 | 7,503 | 12,537 | 223 |
-| Java | 61,640 | 16,068 | 10,576 | 321 |
+| Dart | 2,075,985 | 344,530 | 289,265 | 6613 |
+| Cpp | 412,226 | 41,035 | 75,543 | 1860 |
+| CHeader | 97,016 | 53,507 | 34,027 | 1794 |
+| ObjectiveCpp | 65,831 | 7,432 | 12,529 | 222 |
+| Java | 62,201 | 16,129 | 10,640 | 321 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.19.0-0.1.pre` (2024-01-11)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 181,631 · **Forks**: 31,830 · **Open issues**: 117,717 · **Contributors**: 2,202
+- **Stars**: 181,653 · **Forks**: 31,509 · **Open issues**: 117,729 · **Contributors**: 2,206
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 52198 · **Open PRs**: 851 · **Closed issues**: 104828 · **Open issues**: 12889 · **Commits**: 93431
+- **Releases**: 7 · **Merged PRs**: 52239 · **Open PRs**: 841 · **Closed issues**: 104859 · **Open issues**: 12870 · **Commits**: 93471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 680 | 378 | 227 | 440 | 806 |
-| last60d | 2026-10-17 | 0 | 1264 | 552 | 654 | 731 | 1444 |
-| 90d | 2026-09-17 | 0 | 1794 | 656 | 1040 | 973 | 2028 |
-| last180d | 2026-06-19 | 0 | 3435 | 799 | 2188 | 1441 | 3702 |
-| 360d | 2025-12-21 | 0 | 6313 | 848 | 4412 | 2077 | 6754 |
-| last720d | 2024-12-26 | 0 | 11951 | 851 | 12461 | 3531 | 11234 |
+| 30d | 2026-11-17 | 0 | 686 | 363 | 228 | 429 | 857 |
+| last60d | 2026-10-18 | 0 | 1294 | 544 | 664 | 723 | 1495 |
+| 90d | 2026-09-18 | 0 | 1798 | 642 | 1036 | 963 | 2079 |
+| last180d | 2026-06-20 | 0 | 3474 | 788 | 2206 | 1431 | 3753 |
+| 360d | 2025-12-22 | 0 | 6344 | 838 | 4416 | 2067 | 6805 |
+| last720d | 2024-12-27 | 0 | 11986 | 841 | 12458 | 3512 | 11273 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for flutter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:47:37Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:43:32Z._
