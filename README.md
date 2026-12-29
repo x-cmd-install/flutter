@@ -14,14 +14,14 @@ x install flutter
 
 ## Code insight
 
-Total: **2,841,401** lines of code across **10821** files in the top 5 languages.
+Total: **2,841,483** lines of code across **10821** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Dart | 2,080,894 | 344,912 | 290,091 | 6614 |
+| Dart | 2,080,899 | 344,925 | 290,091 | 6614 |
 | Cpp | 414,532 | 41,208 | 75,850 | 1865 |
 | CHeader | 97,191 | 53,564 | 34,070 | 1796 |
-| ObjectiveCpp | 66,461 | 7,485 | 12,642 | 223 |
+| ObjectiveCpp | 66,538 | 7,488 | 12,648 | 223 |
 | Java | 62,873 | 16,213 | 10,723 | 323 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,36 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.19.0-0.1.pre` (2024-01-11)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 181,861 · **Forks**: 31,538 · **Open issues**: 117,899 · **Contributors**: 2,209
+- **Stars**: 181,909 · **Forks**: 31,542 · **Open issues**: 117,931 · **Contributors**: 2,209
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 52378 · **Open PRs**: 929 · **Closed issues**: 104962 · **Open issues**: 12937 · **Commits**: 93605
+- **Releases**: 7 · **Merged PRs**: 52383 · **Open PRs**: 937 · **Closed issues**: 104975 · **Open issues**: 12956 · **Commits**: 93610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 591 | 386 | 210 | 414 | 654 |
-| last60d | 2026-10-28 | 0 | 1231 | 577 | 547 | 725 | 1375 |
-| 90d | 2026-09-28 | 0 | 1786 | 713 | 992 | 973 | 1945 |
-| last180d | 2026-06-30 | 0 | 3443 | 873 | 2108 | 1474 | 3663 |
-| 360d | 2026-01-01 | 0 | 6412 | 925 | 4413 | 2147 | 6773 |
-| last720d | 2025-01-06 | 0 | 12065 | 929 | 12383 | 3572 | 11388 |
+| 30d | 2026-11-29 | 0 | 589 | 395 | 212 | 431 | 661 |
+| last60d | 2026-10-30 | 0 | 1176 | 583 | 527 | 731 | 1382 |
+| 90d | 2026-09-30 | 0 | 1750 | 718 | 970 | 981 | 1952 |
+| last180d | 2026-07-02 | 0 | 3411 | 885 | 2094 | 1483 | 3670 |
+| 360d | 2026-01-03 | 0 | 6400 | 934 | 4410 | 2166 | 6780 |
+| last720d | 2025-01-08 | 0 | 12026 | 937 | 12317 | 3584 | 11348 |
+
+## Distribution status
+
+Reported by **73** distros on [repology.org](https://repology.org/project/flutter). **5** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.50.1` | ⚠️ outdated |
+| Debian 14 | `3.50.1` | ⚠️ outdated |
+| Alpine edge | `3.38.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for flutter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:43:41Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:59:47Z._
