@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 181,916 · **Forks**: 31,542 · **Open issues**: 117,942 · **Contributors**: 2,210
+- **Stars**: 181,937 · **Forks**: 31,546 · **Open issues**: 117,952 · **Contributors**: 2,210
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 52389 · **Open PRs**: 947 · **Closed issues**: 104981 · **Open issues**: 12961 · **Commits**: 93616
+- **Releases**: 7 · **Merged PRs**: 52391 · **Open PRs**: 961 · **Closed issues**: 104986 · **Open issues**: 12966 · **Commits**: 93618
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 572 | 388 | 206 | 430 | 670 |
-| last60d | 2026-10-31 | 0 | 1175 | 594 | 525 | 733 | 1391 |
-| 90d | 2026-10-01 | 0 | 1723 | 727 | 969 | 978 | 1961 |
-| last180d | 2026-07-03 | 0 | 3406 | 895 | 2098 | 1489 | 3679 |
-| 360d | 2026-01-04 | 0 | 6400 | 945 | 4410 | 2172 | 6789 |
-| last720d | 2025-01-09 | 0 | 12013 | 947 | 12297 | 3582 | 11337 |
+| 30d | 2026-12-01 | 0 | 538 | 394 | 194 | 411 | 672 |
+| last60d | 2026-11-01 | 0 | 1170 | 604 | 524 | 735 | 1393 |
+| 90d | 2026-10-02 | 0 | 1707 | 740 | 951 | 977 | 1963 |
+| last180d | 2026-07-04 | 0 | 3405 | 909 | 2096 | 1494 | 3681 |
+| 360d | 2026-01-05 | 0 | 6381 | 959 | 4394 | 2175 | 6791 |
+| last720d | 2025-01-10 | 0 | 12000 | 961 | 12276 | 3581 | 11317 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for flutter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:11:02Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:09:00Z._
