@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.19.0-0.1.pre` (2024-01-11)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 181,937 · **Forks**: 31,546 · **Open issues**: 117,952 · **Contributors**: 2,210
+- **Stars**: 181,989 · **Forks**: 31,547 · **Open issues**: 117,957 · **Contributors**: 2,210
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 52391 · **Open PRs**: 961 · **Closed issues**: 104986 · **Open issues**: 12966 · **Commits**: 93618
+- **Releases**: 7 · **Merged PRs**: 52394 · **Open PRs**: 962 · **Closed issues**: 104993 · **Open issues**: 12964 · **Commits**: 93621
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 538 | 394 | 194 | 411 | 672 |
-| last60d | 2026-11-01 | 0 | 1170 | 604 | 524 | 735 | 1393 |
-| 90d | 2026-10-02 | 0 | 1707 | 740 | 951 | 977 | 1963 |
-| last180d | 2026-07-04 | 0 | 3405 | 909 | 2096 | 1494 | 3681 |
-| 360d | 2026-01-05 | 0 | 6381 | 959 | 4394 | 2175 | 6791 |
-| last720d | 2025-01-10 | 0 | 12000 | 961 | 12276 | 3581 | 11317 |
+| 30d | 2026-12-02 | 0 | 514 | 386 | 187 | 398 | 675 |
+| last60d | 2026-11-02 | 0 | 1152 | 601 | 514 | 721 | 1396 |
+| 90d | 2026-10-03 | 0 | 1705 | 742 | 953 | 967 | 1966 |
+| last180d | 2026-07-05 | 0 | 3402 | 911 | 2101 | 1489 | 3684 |
+| 360d | 2026-01-06 | 0 | 6352 | 960 | 4385 | 2173 | 6794 |
+| last720d | 2025-01-11 | 0 | 12001 | 962 | 12269 | 3577 | 11306 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for flutter lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:09:00Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:45:18Z._
