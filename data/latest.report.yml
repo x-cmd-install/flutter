@@ -7,7 +7,7 @@ about:
   latestVersion: "3.19.0-0.1.pre"
   latestRelease: "3.19.0-0.1.pre"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:43:16Z
+  collectedAt: 2027-01-02T06:04:42Z
 timeline:
   created: 2015-03-06
   lastCommit: 2026-12-31
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2024-01-11
   lastPrerelease: 
 popularity:
-  star: 181989
-  watcher: 3569
-  fork: 31547
+  star: 182006
+  watcher: 3570
+  fork: 31548
   release: 7
   contributor: 2210
-  pullRequest: 80130
-  issue: 117957
+  pullRequest: 80157
+  issue: 117963
 language:
   Dart: 94713463
   C++: 21264245
@@ -47,63 +47,63 @@ language:
 totalBytes: 127658855
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 514
-    openPR: 386
-    closedIssue: 187
-    openIssue: 398
+    mergedPR: 478
+    openPR: 379
+    closedIssue: 178
+    openIssue: 388
     commit: 675
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 1152
-    openPR: 601
-    closedIssue: 514
-    openIssue: 721
+    mergedPR: 1115
+    openPR: 603
+    closedIssue: 494
+    openIssue: 712
     commit: 1396
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 1705
-    openPR: 742
-    closedIssue: 953
-    openIssue: 967
+    mergedPR: 1704
+    openPR: 738
+    closedIssue: 950
+    openIssue: 966
     commit: 1966
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 3402
-    openPR: 911
-    closedIssue: 2101
-    openIssue: 1489
+    mergedPR: 3384
+    openPR: 917
+    closedIssue: 2094
+    openIssue: 1488
     commit: 3684
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 6352
-    openPR: 960
-    closedIssue: 4385
-    openIssue: 2173
+    mergedPR: 6325
+    openPR: 966
+    closedIssue: 4369
+    openIssue: 2175
     commit: 6794
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
-    mergedPR: 12001
-    openPR: 962
-    closedIssue: 12269
-    openIssue: 3577
-    commit: 11306
+    mergedPR: 11996
+    openPR: 968
+    closedIssue: 12261
+    openIssue: 3582
+    commit: 11303
 total:
   release: 7
   mergedPR: 52394
-  openPR: 962
-  closedIssue: 104993
-  openIssue: 12964
+  openPR: 968
+  closedIssue: 104994
+  openIssue: 12969
   commit: 93621
 ---
 path: /home/runner/.x-repo/github.com/flutter/flutter
-collectedAt: 2027-01-01T06:44:55Z
+collectedAt: 2027-01-02T06:06:18Z
 loc:
   Dart:
     code: 2084388
